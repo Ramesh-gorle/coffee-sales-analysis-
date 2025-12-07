@@ -1,0 +1,1838 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20253.25.1117.1115                               -->
+<workbook original-version='18.1' source-build='2025.3.0 (20253.25.1117.1115)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <BasicButtonObject />
+    <CollapsiblePane />
+    <IntuitiveSorting />
+    <IntuitiveSorting_SP2 />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <_.fcp.VConnDownstreamExtractsWithWarnings.true...VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+    <WorksheetBackgroundTransparency />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='coffee sales clean' inline='true' name='federated.0tchcic0vbq0km126799s13vbg1a' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='coffee sales clean' name='textscan.093dad0006g54u1c73ozy0jwqhxr'>
+            <connection class='textscan' directory='C:/Users/USER/OneDrive/Documents/My Tableau Prep Repository/Datasources' filename='coffee sales clean.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.093dad0006g54u1c73ozy0jwqhxr' name='coffee sales clean.csv' table='[coffee sales clean#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_IN' separator=','>
+            <column datatype='integer' name='hour_of_day' ordinal='0' />
+            <column datatype='string' name='cash_type' ordinal='1' />
+            <column datatype='real' name='money' ordinal='2' />
+            <column datatype='string' name='coffee_name' ordinal='3' />
+            <column datatype='string' name='Time_of_Day' ordinal='4' />
+            <column datatype='string' name='Weekday' ordinal='5' />
+            <column datatype='string' name='Month_name' ordinal='6' />
+            <column datatype='integer' name='Weekdaysort' ordinal='7' />
+            <column datatype='integer' name='Monthsort' ordinal='8' />
+            <column datatype='date' name='Date' ordinal='9' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[coffee sales clean.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_GB&quot;</attribute>
+              <attribute datatype='string' name='currency'>&quot;₹&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_IN&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>hour_of_day</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[hour_of_day]</local-name>
+            <parent-name>[coffee sales clean.csv]</parent-name>
+            <remote-alias>hour_of_day</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[coffee sales clean.csv_F2B2EE9D39A54065811238148A4120D7]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>cash_type</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[cash_type]</local-name>
+            <parent-name>[coffee sales clean.csv]</parent-name>
+            <remote-alias>cash_type</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[coffee sales clean.csv_F2B2EE9D39A54065811238148A4120D7]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>money</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[money]</local-name>
+            <parent-name>[coffee sales clean.csv]</parent-name>
+            <remote-alias>money</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[coffee sales clean.csv_F2B2EE9D39A54065811238148A4120D7]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>coffee_name</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[coffee_name]</local-name>
+            <parent-name>[coffee sales clean.csv]</parent-name>
+            <remote-alias>coffee_name</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[coffee sales clean.csv_F2B2EE9D39A54065811238148A4120D7]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Time_of_Day</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Time_of_Day]</local-name>
+            <parent-name>[coffee sales clean.csv]</parent-name>
+            <remote-alias>Time_of_Day</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[coffee sales clean.csv_F2B2EE9D39A54065811238148A4120D7]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Weekday</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Weekday]</local-name>
+            <parent-name>[coffee sales clean.csv]</parent-name>
+            <remote-alias>Weekday</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[coffee sales clean.csv_F2B2EE9D39A54065811238148A4120D7]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Month_name</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Month_name]</local-name>
+            <parent-name>[coffee sales clean.csv]</parent-name>
+            <remote-alias>Month_name</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[coffee sales clean.csv_F2B2EE9D39A54065811238148A4120D7]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Weekdaysort</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Weekdaysort]</local-name>
+            <parent-name>[coffee sales clean.csv]</parent-name>
+            <remote-alias>Weekdaysort</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[coffee sales clean.csv_F2B2EE9D39A54065811238148A4120D7]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Monthsort</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Monthsort]</local-name>
+            <parent-name>[coffee sales clean.csv]</parent-name>
+            <remote-alias>Monthsort</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[coffee sales clean.csv_F2B2EE9D39A54065811238148A4120D7]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Date</remote-name>
+            <remote-type>133</remote-type>
+            <local-name>[Date]</local-name>
+            <parent-name>[coffee sales clean.csv]</parent-name>
+            <remote-alias>Date</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[coffee sales clean.csv_F2B2EE9D39A54065811238148A4120D7]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Month name' datatype='string' name='[Month_name]' role='dimension' type='nominal' />
+      <column caption='Time of Day' datatype='string' name='[Time_of_Day]' role='dimension' type='nominal' />
+      <column caption='coffee sales clean.csv' datatype='table' name='[__tableau_internal_object_id__].[coffee sales clean.csv_F2B2EE9D39A54065811238148A4120D7]' role='measure' type='quantitative' />
+      <column caption='Cash Type' datatype='string' name='[cash_type]' role='dimension' type='nominal' />
+      <column caption='Coffee Name' datatype='string' name='[coffee_name]' role='dimension' type='nominal' />
+      <column caption='Hour Of Day' datatype='integer' name='[hour_of_day]' role='dimension' type='quantitative' />
+      <column caption='Money' datatype='real' name='[money]' role='measure' type='quantitative' />
+      <column-instance column='[Time_of_Day]' derivation='None' name='[none:Time_of_Day:nk]' pivot='key' type='nominal' />
+      <group caption='Action (Time of Day,Coffee Name)' hidden='true' name='[Action (Time of Day,Coffee Name)]' name-style='unqualified' user:auto-column='sheet_link'>
+        <groupfilter function='crossjoin'>
+          <groupfilter function='level-members' level='[Time_of_Day]' />
+          <groupfilter function='level-members' level='[coffee_name]' />
+        </groupfilter>
+      </group>
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='C:/Users/USER/AppData/Local/Temp/TableauTemp/#TableauTemp_0xysx0r184am1t1e4epd80gf7g57.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='12/06/2025 06:46:15 AM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>hour_of_day</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[hour_of_day]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>hour_of_day</remote-alias>
+              <ordinal>0</ordinal>
+              <family>coffee sales clean.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>16</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[coffee sales clean.csv_F2B2EE9D39A54065811238148A4120D7]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>cash_type</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[cash_type]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>cash_type</remote-alias>
+              <ordinal>1</ordinal>
+              <family>coffee sales clean.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>1</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[coffee sales clean.csv_F2B2EE9D39A54065811238148A4120D7]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>money</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[money]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>money</remote-alias>
+              <ordinal>2</ordinal>
+              <family>coffee sales clean.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>13</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[coffee sales clean.csv_F2B2EE9D39A54065811238148A4120D7]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>coffee_name</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[coffee_name]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>coffee_name</remote-alias>
+              <ordinal>3</ordinal>
+              <family>coffee sales clean.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>8</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[coffee sales clean.csv_F2B2EE9D39A54065811238148A4120D7]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Time_of_Day</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Time_of_Day]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Time_of_Day</remote-alias>
+              <ordinal>4</ordinal>
+              <family>coffee sales clean.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[coffee sales clean.csv_F2B2EE9D39A54065811238148A4120D7]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Weekday</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Weekday]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Weekday</remote-alias>
+              <ordinal>5</ordinal>
+              <family>coffee sales clean.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>7</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[coffee sales clean.csv_F2B2EE9D39A54065811238148A4120D7]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Month_name</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Month_name]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Month_name</remote-alias>
+              <ordinal>6</ordinal>
+              <family>coffee sales clean.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>12</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[coffee sales clean.csv_F2B2EE9D39A54065811238148A4120D7]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Weekdaysort</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Weekdaysort]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Weekdaysort</remote-alias>
+              <ordinal>7</ordinal>
+              <family>coffee sales clean.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>7</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[coffee sales clean.csv_F2B2EE9D39A54065811238148A4120D7]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Monthsort</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Monthsort]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Monthsort</remote-alias>
+              <ordinal>8</ordinal>
+              <family>coffee sales clean.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>12</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[coffee sales clean.csv_F2B2EE9D39A54065811238148A4120D7]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Date</remote-name>
+              <remote-type>133</remote-type>
+              <local-name>[Date]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Date</remote-alias>
+              <ordinal>9</ordinal>
+              <family>coffee sales clean.csv</family>
+              <local-type>date</local-type>
+              <aggregation>Year</aggregation>
+              <approx-count>405</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[coffee sales clean.csv_F2B2EE9D39A54065811238148A4120D7]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[none:Time_of_Day:nk]' type='palette'>
+            <map to='#4e79a7'>
+              <bucket>&quot;Afternoon&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;Night&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;Morning&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;India&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='coffee sales clean.csv' id='coffee sales clean.csv_F2B2EE9D39A54065811238148A4120D7'>
+            <properties context=''>
+              <relation connection='textscan.093dad0006g54u1c73ozy0jwqhxr' name='coffee sales clean.csv' table='[coffee sales clean#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_IN' separator=','>
+                  <column datatype='integer' name='hour_of_day' ordinal='0' />
+                  <column datatype='string' name='cash_type' ordinal='1' />
+                  <column datatype='real' name='money' ordinal='2' />
+                  <column datatype='string' name='coffee_name' ordinal='3' />
+                  <column datatype='string' name='Time_of_Day' ordinal='4' />
+                  <column datatype='string' name='Weekday' ordinal='5' />
+                  <column datatype='string' name='Month_name' ordinal='6' />
+                  <column datatype='integer' name='Weekdaysort' ordinal='7' />
+                  <column datatype='integer' name='Monthsort' ordinal='8' />
+                  <column datatype='date' name='Date' ordinal='9' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <shared-views>
+    <shared-view name='federated.0tchcic0vbq0km126799s13vbg1a'>
+      <datasources>
+        <datasource caption='coffee sales clean' name='federated.0tchcic0vbq0km126799s13vbg1a' />
+      </datasources>
+      <datasource-dependencies datasource='federated.0tchcic0vbq0km126799s13vbg1a'>
+        <column datatype='date' name='[Date]' role='dimension' type='ordinal' />
+        <column caption='Month name' datatype='string' name='[Month_name]' role='dimension' type='nominal' />
+        <column caption='Time of Day' datatype='string' name='[Time_of_Day]' role='dimension' type='nominal' />
+        <column datatype='string' name='[Weekday]' role='dimension' type='nominal' />
+        <column caption='Coffee Name' datatype='string' name='[coffee_name]' role='dimension' type='nominal' />
+        <column-instance column='[Date]' derivation='None' name='[none:Date:qk]' pivot='key' type='quantitative' />
+        <column-instance column='[Month_name]' derivation='None' name='[none:Month_name:nk]' pivot='key' type='nominal' />
+        <column-instance column='[Time_of_Day]' derivation='None' name='[none:Time_of_Day:nk]' pivot='key' type='nominal' />
+        <column-instance column='[Weekday]' derivation='None' name='[none:Weekday:nk]' pivot='key' type='nominal' />
+        <column-instance column='[coffee_name]' derivation='None' name='[none:coffee_name:nk]' pivot='key' type='nominal' />
+      </datasource-dependencies>
+      <filter class='quantitative' column='[federated.0tchcic0vbq0km126799s13vbg1a].[none:Date:qk]' included-values='all'>
+        <target field='[federated.0tchcic0vbq0km126799s13vbg1a].[none:Date:qk]' />
+      </filter>
+      <filter class='categorical' column='[federated.0tchcic0vbq0km126799s13vbg1a].[none:Month_name:nk]'>
+        <groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+          <groupfilter function='member' level='[none:Month_name:nk]' member='&quot;Apr&quot;' />
+          <groupfilter function='member' level='[none:Month_name:nk]' member='&quot;Aug&quot;' />
+          <groupfilter function='member' level='[none:Month_name:nk]' member='&quot;Dec&quot;' />
+          <groupfilter function='member' level='[none:Month_name:nk]' member='&quot;Feb&quot;' />
+          <groupfilter function='member' level='[none:Month_name:nk]' member='&quot;Jan&quot;' />
+          <groupfilter function='member' level='[none:Month_name:nk]' member='&quot;Jul&quot;' />
+          <groupfilter function='member' level='[none:Month_name:nk]' member='&quot;Jun&quot;' />
+          <groupfilter function='member' level='[none:Month_name:nk]' member='&quot;Mar&quot;' />
+          <groupfilter function='member' level='[none:Month_name:nk]' member='&quot;May&quot;' />
+          <groupfilter function='member' level='[none:Month_name:nk]' member='&quot;Nov&quot;' />
+          <groupfilter function='member' level='[none:Month_name:nk]' member='&quot;Oct&quot;' />
+          <groupfilter function='member' level='[none:Month_name:nk]' member='&quot;Sep&quot;' />
+        </groupfilter>
+        <target field='[federated.0tchcic0vbq0km126799s13vbg1a].[none:Month_name:nk]' />
+      </filter>
+      <filter class='categorical' column='[federated.0tchcic0vbq0km126799s13vbg1a].[none:Time_of_Day:nk]'>
+        <groupfilter function='level-members' level='[none:Time_of_Day:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+        <target field='[federated.0tchcic0vbq0km126799s13vbg1a].[none:Time_of_Day:nk]' />
+      </filter>
+      <filter class='categorical' column='[federated.0tchcic0vbq0km126799s13vbg1a].[none:Weekday:nk]'>
+        <groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+          <groupfilter function='member' level='[none:Weekday:nk]' member='&quot;Fri&quot;' />
+          <groupfilter function='member' level='[none:Weekday:nk]' member='&quot;Mon&quot;' />
+          <groupfilter function='member' level='[none:Weekday:nk]' member='&quot;Sat&quot;' />
+          <groupfilter function='member' level='[none:Weekday:nk]' member='&quot;Sun&quot;' />
+          <groupfilter function='member' level='[none:Weekday:nk]' member='&quot;Thu&quot;' />
+          <groupfilter function='member' level='[none:Weekday:nk]' member='&quot;Tue&quot;' />
+          <groupfilter function='member' level='[none:Weekday:nk]' member='&quot;Wed&quot;' />
+        </groupfilter>
+        <target field='[federated.0tchcic0vbq0km126799s13vbg1a].[none:Weekday:nk]' />
+      </filter>
+      <filter class='categorical' column='[federated.0tchcic0vbq0km126799s13vbg1a].[none:coffee_name:nk]'>
+        <groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+          <groupfilter function='member' level='[none:coffee_name:nk]' member='&quot;Americano&quot;' />
+          <groupfilter function='member' level='[none:coffee_name:nk]' member='&quot;Americano with Milk&quot;' />
+          <groupfilter function='member' level='[none:coffee_name:nk]' member='&quot;Cappuccino&quot;' />
+          <groupfilter function='member' level='[none:coffee_name:nk]' member='&quot;Cocoa&quot;' />
+          <groupfilter function='member' level='[none:coffee_name:nk]' member='&quot;Cortado&quot;' />
+          <groupfilter function='member' level='[none:coffee_name:nk]' member='&quot;Espresso&quot;' />
+          <groupfilter function='member' level='[none:coffee_name:nk]' member='&quot;Hot Chocolate&quot;' />
+          <groupfilter function='member' level='[none:coffee_name:nk]' member='&quot;Latte&quot;' />
+        </groupfilter>
+        <target field='[federated.0tchcic0vbq0km126799s13vbg1a].[none:coffee_name:nk]' />
+      </filter>
+    </shared-view>
+  </shared-views>
+  <actions>
+    <action caption='Filter 1 (generated)' name='[Action1_0DD892DD2FCC4106B26AE78B05A3BCA7]'>
+      <activation auto-clear='true' type='on-select' />
+      <source dashboard='Dashboard 1' type='sheet' worksheet='Sheet 3' />
+      <command command='tsc:tsl-filter'>
+        <param name='special-fields' value='all' />
+        <param name='target' value='Dashboard 1' />
+      </command>
+    </action>
+    <action caption='Filter 2 (generated)' name='[Action2_2D8A06DEECD84855A84CBC6B3F4DEC76]'>
+      <activation auto-clear='true' type='on-select' />
+      <source dashboard='Dashboard 1' type='sheet' worksheet='Sheet 2' />
+      <command command='tsc:tsl-filter'>
+        <param name='special-fields' value='all' />
+        <param name='target' value='Dashboard 1' />
+      </command>
+    </action>
+    <action caption='Filter 3 (generated)' name='[Action3_DAEC1E81CAC74F5CAC2D442828D5AEAC]'>
+      <activation auto-clear='true' type='on-select' />
+      <source dashboard='Dashboard 1' type='sheet' worksheet='Sheet 1' />
+      <command command='tsc:tsl-filter'>
+        <param name='special-fields' value='all' />
+        <param name='target' value='Dashboard 1' />
+      </command>
+    </action>
+    <action caption='Filter 4 (generated)' name='[Action4_427B9EC9C47340B4866B3564729A349C]'>
+      <activation auto-clear='true' type='on-select' />
+      <source dashboard='Dashboard 1' type='sheet' worksheet='Sheet 5' />
+      <command command='tsc:tsl-filter'>
+        <param name='special-fields' value='all' />
+        <param name='target' value='Dashboard 1' />
+      </command>
+    </action>
+  </actions>
+  <worksheets>
+    <worksheet name='Sheet 1'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#e15759'>Coffee flavour wise sales</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='coffee sales clean' name='federated.0tchcic0vbq0km126799s13vbg1a' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0tchcic0vbq0km126799s13vbg1a'>
+            <column datatype='date' name='[Date]' role='dimension' type='ordinal' />
+            <column caption='Month name' datatype='string' name='[Month_name]' role='dimension' type='nominal' />
+            <column caption='Time of Day' datatype='string' name='[Time_of_Day]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Weekday]' role='dimension' type='nominal' />
+            <column caption='Coffee Name' datatype='string' name='[coffee_name]' role='dimension' type='nominal' />
+            <column caption='Money' datatype='real' name='[money]' role='measure' type='quantitative' />
+            <column-instance column='[Date]' derivation='None' name='[none:Date:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Month_name]' derivation='None' name='[none:Month_name:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Time_of_Day]' derivation='None' name='[none:Time_of_Day:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Weekday]' derivation='None' name='[none:Weekday:nk]' pivot='key' type='nominal' />
+            <column-instance column='[coffee_name]' derivation='None' name='[none:coffee_name:nk]' pivot='key' type='nominal' />
+            <column-instance column='[money]' derivation='Sum' name='[sum:money:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0tchcic0vbq0km126799s13vbg1a].[Action (Time of Day,Coffee Name)]'>
+            <groupfilter function='crossjoin' user:ui-action-filter='[Action4_427B9EC9C47340B4866B3564729A349C]' user:ui-enumeration='all' user:ui-marker='enumerate'>
+              <groupfilter function='level-members' level='[Time_of_Day]' />
+              <groupfilter function='level-members' level='[coffee_name]' />
+            </groupfilter>
+          </filter>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.0tchcic0vbq0km126799s13vbg1a].[none:coffee_name:nk]' direction='ASC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.0tchcic0vbq0km126799s13vbg1a].[sum:money:qk]' shelf='columns' />
+          </shelf-sorts>
+          <slices>
+            <column>[federated.0tchcic0vbq0km126799s13vbg1a].[none:coffee_name:nk]</column>
+            <column>[federated.0tchcic0vbq0km126799s13vbg1a].[none:Month_name:nk]</column>
+            <column>[federated.0tchcic0vbq0km126799s13vbg1a].[none:Weekday:nk]</column>
+            <column>[federated.0tchcic0vbq0km126799s13vbg1a].[none:Time_of_Day:nk]</column>
+            <column>[federated.0tchcic0vbq0km126799s13vbg1a].[none:Date:qk]</column>
+            <column>[federated.0tchcic0vbq0km126799s13vbg1a].[Action (Time of Day,Coffee Name)]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='display' class='0' field='[federated.0tchcic0vbq0km126799s13vbg1a].[sum:money:qk]' scope='rows' value='false' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='display' field='[federated.0tchcic0vbq0km126799s13vbg1a].[none:coffee_name:nk]' value='false' />
+          </style-rule>
+          <style-rule element='pane'>
+            <format attr='background-color' data-class='subtotal' scope='rows' value='#00000000' />
+            <format attr='background-color' data-class='total' scope='rows' value='#00000000' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#e6e6e6' />
+          </style-rule>
+          <style-rule element='caption'>
+            <format attr='background-color' value='#e6e6e6' />
+            <format attr='border-color' value='#f5f5f5' />
+            <format attr='border-width' value='0' />
+            <format attr='border-style' value='none' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='stroke-size' scope='rows' value='0' />
+            <format attr='line-visibility' scope='rows' value='off' />
+          </style-rule>
+          <style-rule element='zeroline'>
+            <format attr='line-pattern-only' scope='cols' value='solid' />
+            <format attr='stroke-size' scope='cols' value='0' />
+            <format attr='line-visibility' scope='cols' value='off' />
+          </style-rule>
+          <style-rule element='title'>
+            <format attr='background-color' value='#e6e6e6' />
+            <format attr='border-color' value='#e6e6e6' />
+            <format attr='border-width' value='0' />
+            <format attr='border-style' value='none' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.0tchcic0vbq0km126799s13vbg1a].[sum:money:qk]' />
+              <text column='[federated.0tchcic0vbq0km126799s13vbg1a].[none:coffee_name:nk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run bold='true' fontsize='11'><![CDATA[<[federated.0tchcic0vbq0km126799s13vbg1a].[none:coffee_name:nk]>]]></run>
+                <run>Æ&#10;</run>
+                <run bold='true' fontsize='11'><![CDATA[  $<[federated.0tchcic0vbq0km126799s13vbg1a].[sum:money:qk]>]]></run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0tchcic0vbq0km126799s13vbg1a].[sum:money:qk]</rows>
+        <cols>[federated.0tchcic0vbq0km126799s13vbg1a].[none:coffee_name:nk]</cols>
+      </table>
+      <simple-id uuid='{58BBB761-80F0-4084-96C7-86F6B6767D91}' />
+    </worksheet>
+    <worksheet name='Sheet 2'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#e15759'>Month wise cofee sales </run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='coffee sales clean' name='federated.0tchcic0vbq0km126799s13vbg1a' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0tchcic0vbq0km126799s13vbg1a'>
+            <column datatype='date' name='[Date]' role='dimension' type='ordinal' />
+            <column caption='Month name' datatype='string' name='[Month_name]' role='dimension' type='nominal' />
+            <column caption='Time of Day' datatype='string' name='[Time_of_Day]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Weekday]' role='dimension' type='nominal' />
+            <column-instance column='[__tableau_internal_object_id__].[coffee sales clean.csv_F2B2EE9D39A54065811238148A4120D7]' derivation='Count' name='[__tableau_internal_object_id__].[cnt:coffee sales clean.csv_F2B2EE9D39A54065811238148A4120D7:qk]' pivot='key' type='quantitative' />
+            <column caption='coffee sales clean.csv' datatype='table' name='[__tableau_internal_object_id__].[coffee sales clean.csv_F2B2EE9D39A54065811238148A4120D7]' role='measure' type='quantitative' />
+            <column caption='Coffee Name' datatype='string' name='[coffee_name]' role='dimension' type='nominal' />
+            <column-instance column='[Date]' derivation='Month' name='[mn:Date:ok]' pivot='key' type='ordinal' />
+            <column caption='Money' datatype='real' name='[money]' role='measure' type='quantitative' />
+            <column-instance column='[Date]' derivation='None' name='[none:Date:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Month_name]' derivation='None' name='[none:Month_name:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Time_of_Day]' derivation='None' name='[none:Time_of_Day:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Weekday]' derivation='None' name='[none:Weekday:nk]' pivot='key' type='nominal' />
+            <column-instance column='[coffee_name]' derivation='None' name='[none:coffee_name:nk]' pivot='key' type='nominal' />
+            <column-instance column='[money]' derivation='Sum' name='[sum:money:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Date]' derivation='Year' name='[yr:Date:ok]' pivot='key' type='ordinal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0tchcic0vbq0km126799s13vbg1a].[Action (Time of Day,Coffee Name)]'>
+            <groupfilter function='crossjoin' user:ui-action-filter='[Action4_427B9EC9C47340B4866B3564729A349C]' user:ui-enumeration='all' user:ui-marker='enumerate'>
+              <groupfilter function='level-members' level='[Time_of_Day]' />
+              <groupfilter function='level-members' level='[coffee_name]' />
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.0tchcic0vbq0km126799s13vbg1a].[none:coffee_name:nk]</column>
+            <column>[federated.0tchcic0vbq0km126799s13vbg1a].[none:Month_name:nk]</column>
+            <column>[federated.0tchcic0vbq0km126799s13vbg1a].[none:Weekday:nk]</column>
+            <column>[federated.0tchcic0vbq0km126799s13vbg1a].[none:Time_of_Day:nk]</column>
+            <column>[federated.0tchcic0vbq0km126799s13vbg1a].[none:Date:qk]</column>
+            <column>[federated.0tchcic0vbq0km126799s13vbg1a].[Action (Time of Day,Coffee Name)]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='display' class='0' field='[federated.0tchcic0vbq0km126799s13vbg1a].[sum:money:qk]' scope='rows' value='false' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#e6e6e6' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='cols' value='false' />
+          </style-rule>
+          <style-rule element='caption'>
+            <format attr='background-color' value='#e6e6e6' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='stroke-size' scope='rows' value='0' />
+            <format attr='line-visibility' scope='rows' value='off' />
+          </style-rule>
+          <style-rule element='zeroline'>
+            <format attr='stroke-size' scope='cols' value='0' />
+            <format attr='line-visibility' scope='cols' value='off' />
+          </style-rule>
+          <style-rule element='title'>
+            <format attr='background-color' value='#e6e6e6' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.0tchcic0vbq0km126799s13vbg1a].[__tableau_internal_object_id__].[cnt:coffee sales clean.csv_F2B2EE9D39A54065811238148A4120D7:qk]' />
+              <text column='[federated.0tchcic0vbq0km126799s13vbg1a].[mn:Date:ok]' />
+              <text column='[federated.0tchcic0vbq0km126799s13vbg1a].[sum:money:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run>&lt;</run>
+                <run>[federated.0tchcic0vbq0km126799s13vbg1a].[__tableau_internal_object_id__].[cnt:coffee sales clean.csv_F2B2EE9D39A54065811238148A4120D7:qk]</run>
+                <run>&gt;&#10;&lt;</run>
+                <run>[federated.0tchcic0vbq0km126799s13vbg1a].[mn:Date:ok]</run>
+                <run>&gt;&#10;$&lt;</run>
+                <run>[federated.0tchcic0vbq0km126799s13vbg1a].[sum:money:qk]</run>
+                <run>&gt;</run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='cell'>
+                <format attr='text-align' value='right' />
+                <format attr='vertical-align' value='top' />
+              </style-rule>
+              <style-rule element='datalabel'>
+                <format attr='color-mode' value='auto' />
+                <format attr='font-size' value='11' />
+                <format attr='font-weight' value='bold' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-color' value='#f17b79' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0tchcic0vbq0km126799s13vbg1a].[sum:money:qk]</rows>
+        <cols>([federated.0tchcic0vbq0km126799s13vbg1a].[yr:Date:ok] / [federated.0tchcic0vbq0km126799s13vbg1a].[mn:Date:ok])</cols>
+      </table>
+      <simple-id uuid='{0374B2BA-F180-4A12-8E58-D1B7DED6C636}' />
+    </worksheet>
+    <worksheet name='Sheet 3'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#e15759'>Time wise sales</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='coffee sales clean' name='federated.0tchcic0vbq0km126799s13vbg1a' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0tchcic0vbq0km126799s13vbg1a'>
+            <column datatype='date' name='[Date]' role='dimension' type='ordinal' />
+            <column caption='Month name' datatype='string' name='[Month_name]' role='dimension' type='nominal' />
+            <column caption='Time of Day' datatype='string' name='[Time_of_Day]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Weekday]' role='dimension' type='nominal' />
+            <column-instance column='[__tableau_internal_object_id__].[coffee sales clean.csv_F2B2EE9D39A54065811238148A4120D7]' derivation='Count' name='[__tableau_internal_object_id__].[cnt:coffee sales clean.csv_F2B2EE9D39A54065811238148A4120D7:qk]' pivot='key' type='quantitative' />
+            <column caption='coffee sales clean.csv' datatype='table' name='[__tableau_internal_object_id__].[coffee sales clean.csv_F2B2EE9D39A54065811238148A4120D7]' role='measure' type='quantitative' />
+            <column caption='Coffee Name' datatype='string' name='[coffee_name]' role='dimension' type='nominal' />
+            <column caption='Money' datatype='real' name='[money]' role='measure' type='quantitative' />
+            <column-instance column='[Date]' derivation='None' name='[none:Date:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Month_name]' derivation='None' name='[none:Month_name:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Time_of_Day]' derivation='None' name='[none:Time_of_Day:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Weekday]' derivation='None' name='[none:Weekday:nk]' pivot='key' type='nominal' />
+            <column-instance column='[coffee_name]' derivation='None' name='[none:coffee_name:nk]' pivot='key' type='nominal' />
+            <column-instance column='[money]' derivation='Sum' name='[sum:money:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0tchcic0vbq0km126799s13vbg1a].[Action (Time of Day,Coffee Name)]'>
+            <groupfilter function='crossjoin' user:ui-action-filter='[Action4_427B9EC9C47340B4866B3564729A349C]' user:ui-enumeration='all' user:ui-marker='enumerate'>
+              <groupfilter function='level-members' level='[Time_of_Day]' />
+              <groupfilter function='level-members' level='[coffee_name]' />
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.0tchcic0vbq0km126799s13vbg1a].[none:Weekday:nk]</column>
+            <column>[federated.0tchcic0vbq0km126799s13vbg1a].[none:Month_name:nk]</column>
+            <column>[federated.0tchcic0vbq0km126799s13vbg1a].[none:coffee_name:nk]</column>
+            <column>[federated.0tchcic0vbq0km126799s13vbg1a].[none:Time_of_Day:nk]</column>
+            <column>[federated.0tchcic0vbq0km126799s13vbg1a].[none:Date:qk]</column>
+            <column>[federated.0tchcic0vbq0km126799s13vbg1a].[Action (Time of Day,Coffee Name)]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='table'>
+            <format attr='background-color' value='#e6e6e6' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='color' value='#000000' />
+            <format attr='font-weight' value='bold' />
+            <format attr='font-size' value='11' />
+          </style-rule>
+          <style-rule element='title'>
+            <format attr='background-color' value='#e6e6e6' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Pie' />
+            <encodings>
+              <color column='[federated.0tchcic0vbq0km126799s13vbg1a].[none:Time_of_Day:nk]' />
+              <wedge-size column='[federated.0tchcic0vbq0km126799s13vbg1a].[__tableau_internal_object_id__].[cnt:coffee sales clean.csv_F2B2EE9D39A54065811238148A4120D7:qk]' />
+              <text column='[federated.0tchcic0vbq0km126799s13vbg1a].[none:Time_of_Day:nk]' />
+              <text column='[federated.0tchcic0vbq0km126799s13vbg1a].[sum:money:qk]' />
+              <text column='[federated.0tchcic0vbq0km126799s13vbg1a].[__tableau_internal_object_id__].[cnt:coffee sales clean.csv_F2B2EE9D39A54065811238148A4120D7:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run>&lt;</run>
+                <run>[federated.0tchcic0vbq0km126799s13vbg1a].[none:Time_of_Day:nk]</run>
+                <run>&gt;&#10;$&lt;</run>
+                <run>[federated.0tchcic0vbq0km126799s13vbg1a].[sum:money:qk]</run>
+                <run>&gt;&#10;&lt;</run>
+                <run>[federated.0tchcic0vbq0km126799s13vbg1a].[__tableau_internal_object_id__].[cnt:coffee sales clean.csv_F2B2EE9D39A54065811238148A4120D7:qk]</run>
+                <run>&gt;</run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{EC403F48-5D7F-449A-84DB-A711F81741D1}' />
+    </worksheet>
+    <worksheet name='Sheet 4'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='coffee sales clean' name='federated.0tchcic0vbq0km126799s13vbg1a' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0tchcic0vbq0km126799s13vbg1a'>
+            <column datatype='date' name='[Date]' role='dimension' type='ordinal' />
+            <column caption='Month name' datatype='string' name='[Month_name]' role='dimension' type='nominal' />
+            <column caption='Time of Day' datatype='string' name='[Time_of_Day]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Weekday]' role='dimension' type='nominal' />
+            <column caption='Coffee Name' datatype='string' name='[coffee_name]' role='dimension' type='nominal' />
+            <column caption='Money' datatype='real' name='[money]' role='measure' type='quantitative' />
+            <column-instance column='[Date]' derivation='None' name='[none:Date:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Month_name]' derivation='None' name='[none:Month_name:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Time_of_Day]' derivation='None' name='[none:Time_of_Day:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Weekday]' derivation='None' name='[none:Weekday:nk]' pivot='key' type='nominal' />
+            <column-instance column='[coffee_name]' derivation='None' name='[none:coffee_name:nk]' pivot='key' type='nominal' />
+            <column-instance column='[money]' derivation='Sum' name='[sum:money:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[money]' derivation='Sum' name='[sum:money:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <slices>
+            <column>[federated.0tchcic0vbq0km126799s13vbg1a].[none:coffee_name:nk]</column>
+            <column>[federated.0tchcic0vbq0km126799s13vbg1a].[none:Month_name:nk]</column>
+            <column>[federated.0tchcic0vbq0km126799s13vbg1a].[none:Weekday:nk]</column>
+            <column>[federated.0tchcic0vbq0km126799s13vbg1a].[none:Time_of_Day:nk]</column>
+            <column>[federated.0tchcic0vbq0km126799s13vbg1a].[none:Date:qk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='line-visibility' value='on' />
+            <format attr='line-pattern-only' value='solid' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='height' value='124' />
+            <format attr='width' value='326' />
+            <format attr='vertical-align' value='center' />
+            <format attr='text-align' value='center' />
+            <format attr='wrap' data-class='total' value='on' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#e6e6e6' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane id='2' selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.0tchcic0vbq0km126799s13vbg1a].[sum:money:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run bold='true' fontcolor='#e15759' fontsize='11'>Toatl sales</run>
+                <run>Æ&#10;</run>
+                <run bold='true' fontcolor='#e15759'><![CDATA[<[federated.0tchcic0vbq0km126799s13vbg1a].[sum:money:qk]>]]></run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minheight' value='-1' />
+                <format attr='maxheight' value='-1' />
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+        <pages>
+          <column>[federated.0tchcic0vbq0km126799s13vbg1a].[sum:money:ok]</column>
+        </pages>
+      </table>
+      <simple-id uuid='{987014A0-C635-44B6-AA83-7A134540097D}' />
+    </worksheet>
+    <worksheet name='Sheet 4 (2)'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='coffee sales clean' name='federated.0tchcic0vbq0km126799s13vbg1a' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0tchcic0vbq0km126799s13vbg1a'>
+            <column datatype='date' name='[Date]' role='dimension' type='ordinal' />
+            <column caption='Month name' datatype='string' name='[Month_name]' role='dimension' type='nominal' />
+            <column caption='Time of Day' datatype='string' name='[Time_of_Day]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Weekday]' role='dimension' type='nominal' />
+            <column-instance column='[__tableau_internal_object_id__].[coffee sales clean.csv_F2B2EE9D39A54065811238148A4120D7]' derivation='Count' name='[__tableau_internal_object_id__].[cnt:coffee sales clean.csv_F2B2EE9D39A54065811238148A4120D7:qk]' pivot='key' type='quantitative' />
+            <column caption='coffee sales clean.csv' datatype='table' name='[__tableau_internal_object_id__].[coffee sales clean.csv_F2B2EE9D39A54065811238148A4120D7]' role='measure' type='quantitative' />
+            <column caption='Coffee Name' datatype='string' name='[coffee_name]' role='dimension' type='nominal' />
+            <column caption='Money' datatype='real' name='[money]' role='measure' type='quantitative' />
+            <column-instance column='[Date]' derivation='None' name='[none:Date:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Month_name]' derivation='None' name='[none:Month_name:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Time_of_Day]' derivation='None' name='[none:Time_of_Day:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Weekday]' derivation='None' name='[none:Weekday:nk]' pivot='key' type='nominal' />
+            <column-instance column='[coffee_name]' derivation='None' name='[none:coffee_name:nk]' pivot='key' type='nominal' />
+            <column-instance column='[money]' derivation='Sum' name='[sum:money:ok]' pivot='key' type='ordinal' />
+          </datasource-dependencies>
+          <slices>
+            <column>[federated.0tchcic0vbq0km126799s13vbg1a].[none:coffee_name:nk]</column>
+            <column>[federated.0tchcic0vbq0km126799s13vbg1a].[none:Month_name:nk]</column>
+            <column>[federated.0tchcic0vbq0km126799s13vbg1a].[none:Weekday:nk]</column>
+            <column>[federated.0tchcic0vbq0km126799s13vbg1a].[none:Time_of_Day:nk]</column>
+            <column>[federated.0tchcic0vbq0km126799s13vbg1a].[none:Date:qk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='line-visibility' value='on' />
+            <format attr='line-pattern-only' value='solid' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='height' value='124' />
+            <format attr='width' value='326' />
+            <format attr='vertical-align' value='center' />
+            <format attr='text-align' value='center' />
+            <format attr='wrap' data-class='total' value='on' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#e6e6e6' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane id='2' selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.0tchcic0vbq0km126799s13vbg1a].[__tableau_internal_object_id__].[cnt:coffee sales clean.csv_F2B2EE9D39A54065811238148A4120D7:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run bold='true' fontcolor='#e15759' fontsize='11'>Total No.of coffees</run>
+                <run>Æ&#10;</run>
+                <run bold='true' fontcolor='#e15759' fontsize='11'><![CDATA[<[federated.0tchcic0vbq0km126799s13vbg1a].[__tableau_internal_object_id__].[cnt:coffee sales clean.csv_F2B2EE9D39A54065811238148A4120D7:qk]>]]></run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minheight' value='-1' />
+                <format attr='maxheight' value='-1' />
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+        <pages>
+          <column>[federated.0tchcic0vbq0km126799s13vbg1a].[sum:money:ok]</column>
+        </pages>
+      </table>
+      <simple-id uuid='{0D47F5DF-1D38-47C5-AC15-BED3108361C9}' />
+    </worksheet>
+    <worksheet name='Sheet 5'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#e15759'>Day wise sales </run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='coffee sales clean' name='federated.0tchcic0vbq0km126799s13vbg1a' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0tchcic0vbq0km126799s13vbg1a'>
+            <column datatype='date' name='[Date]' role='dimension' type='ordinal' />
+            <column caption='Month name' datatype='string' name='[Month_name]' role='dimension' type='nominal' />
+            <column caption='Time of Day' datatype='string' name='[Time_of_Day]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Weekday]' role='dimension' type='nominal' />
+            <column caption='Coffee Name' datatype='string' name='[coffee_name]' role='dimension' type='nominal' />
+            <column caption='Money' datatype='real' name='[money]' role='measure' type='quantitative' />
+            <column-instance column='[Date]' derivation='None' name='[none:Date:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Month_name]' derivation='None' name='[none:Month_name:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Time_of_Day]' derivation='None' name='[none:Time_of_Day:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Weekday]' derivation='None' name='[none:Weekday:nk]' pivot='key' type='nominal' />
+            <column-instance column='[coffee_name]' derivation='None' name='[none:coffee_name:nk]' pivot='key' type='nominal' />
+            <column-instance column='[money]' derivation='Sum' name='[sum:money:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <slices>
+            <column>[federated.0tchcic0vbq0km126799s13vbg1a].[none:coffee_name:nk]</column>
+            <column>[federated.0tchcic0vbq0km126799s13vbg1a].[none:Month_name:nk]</column>
+            <column>[federated.0tchcic0vbq0km126799s13vbg1a].[none:Weekday:nk]</column>
+            <column>[federated.0tchcic0vbq0km126799s13vbg1a].[none:Time_of_Day:nk]</column>
+            <column>[federated.0tchcic0vbq0km126799s13vbg1a].[none:Date:qk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='display' class='0' field='[federated.0tchcic0vbq0km126799s13vbg1a].[sum:money:qk]' scope='rows' value='false' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#e6e6e6' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='cols' value='false' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='stroke-size' scope='rows' value='0' />
+            <format attr='line-visibility' scope='rows' value='off' />
+          </style-rule>
+          <style-rule element='title'>
+            <format attr='background-color' value='#e6e6e6' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane id='2' selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0tchcic0vbq0km126799s13vbg1a].[none:Time_of_Day:nk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.0tchcic0vbq0km126799s13vbg1a].[sum:money:qk]</rows>
+        <cols>([federated.0tchcic0vbq0km126799s13vbg1a].[none:coffee_name:nk] / [federated.0tchcic0vbq0km126799s13vbg1a].[none:Time_of_Day:nk])</cols>
+      </table>
+      <simple-id uuid='{05BE143C-E106-4FD4-B14D-94709BD32207}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='Dashboard 1'>
+      <style />
+      <size maxheight='860' maxwidth='1820' minheight='560' minwidth='1020' sizing-mode='range' />
+      <datasources>
+        <datasource caption='coffee sales clean' name='federated.0tchcic0vbq0km126799s13vbg1a' />
+      </datasources>
+      <datasource-dependencies datasource='federated.0tchcic0vbq0km126799s13vbg1a'>
+        <column datatype='date' name='[Date]' role='dimension' type='ordinal' />
+        <column caption='Month name' datatype='string' name='[Month_name]' role='dimension' type='nominal' />
+        <column caption='Time of Day' datatype='string' name='[Time_of_Day]' role='dimension' type='nominal' />
+        <column datatype='string' name='[Weekday]' role='dimension' type='nominal' />
+        <column caption='Coffee Name' datatype='string' name='[coffee_name]' role='dimension' type='nominal' />
+        <column-instance column='[Date]' derivation='None' name='[none:Date:qk]' pivot='key' type='quantitative' />
+        <column-instance column='[Month_name]' derivation='None' name='[none:Month_name:nk]' pivot='key' type='nominal' />
+        <column-instance column='[Time_of_Day]' derivation='None' name='[none:Time_of_Day:nk]' pivot='key' type='nominal' />
+        <column-instance column='[Weekday]' derivation='None' name='[none:Weekday:nk]' pivot='key' type='nominal' />
+        <column-instance column='[coffee_name]' derivation='None' name='[none:coffee_name:nk]' pivot='key' type='nominal' />
+      </datasource-dependencies>
+      <zones>
+        <zone h='41823' id='3' name='Sheet 2' w='48280' x='50573' y='57678'>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='solid' />
+            <format attr='border-width' value='1' />
+            <format attr='background-color' value='#e6e6e6' />
+          </zone-style>
+        </zone>
+        <zone h='41901' id='4' name='Sheet 3' w='30037' x='20393' y='57697'>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='solid' />
+            <format attr='border-width' value='1' />
+            <format attr='background-color' value='#e6e6e6' />
+          </zone-style>
+        </zone>
+        <zone h='56627' id='5' name='Sheet 1' w='45639' x='53133' y='937'>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='solid' />
+            <format attr='border-width' value='1' />
+            <format attr='background-color' value='#e6e6e6' />
+          </zone-style>
+        </zone>
+        <zone h='56091' id='9' name='Sheet 5' w='32494' x='20393' y='1205'>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='solid' />
+            <format attr='border-width' value='1' />
+            <format attr='background-color' value='#e6e6e6' />
+          </zone-style>
+        </zone>
+        <zone h='27845' id='10' name='Sheet 5' param='[federated.0tchcic0vbq0km126799s13vbg1a].[none:Date:qk]' show-domain='false' show-null-ctrls='false' show-reldate-picker='false' type-v2='filter' w='20209' x='61' y='71754'>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='solid' />
+            <format attr='border-width' value='1' />
+            <format attr='background-color' value='#e6e6e6' />
+          </zone-style>
+        </zone>
+        <zone h='18206' id='11' mode='checkdropdown' name='Sheet 5' param='[federated.0tchcic0vbq0km126799s13vbg1a].[none:Time_of_Day:nk]' type-v2='filter' w='10135' x='10135' y='53146'>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='solid' />
+            <format attr='border-width' value='1' />
+            <format attr='background-color' value='#e6e6e6' />
+          </zone-style>
+        </zone>
+        <zone h='18206' id='12' mode='checkdropdown' name='Sheet 5' param='[federated.0tchcic0vbq0km126799s13vbg1a].[none:Weekday:nk]' type-v2='filter' w='10135' x='61' y='53146'>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='solid' />
+            <format attr='border-width' value='1' />
+            <format attr='background-color' value='#e6e6e6' />
+          </zone-style>
+        </zone>
+        <zone h='18206' id='13' mode='checkdropdown' name='Sheet 5' param='[federated.0tchcic0vbq0km126799s13vbg1a].[none:Month_name:nk]' type-v2='filter' w='10135' x='10135' y='34806'>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='solid' />
+            <format attr='border-width' value='1' />
+            <format attr='background-color' value='#e6e6e6' />
+          </zone-style>
+        </zone>
+        <zone h='18206' id='14' mode='checkdropdown' name='Sheet 5' param='[federated.0tchcic0vbq0km126799s13vbg1a].[none:coffee_name:nk]' type-v2='filter' w='10135' x='61' y='34806'>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='solid' />
+            <format attr='border-width' value='1' />
+            <format attr='background-color' value='#e6e6e6' />
+          </zone-style>
+        </zone>
+        <zone h='3213' id='15' type-v2='dashboard-object' w='1474' x='20393' y='55689'>
+          <button action=''>
+            <toggle-action>tabdoc:toggle-button-click-action window-id=&quot;{91FA9834-5D4D-4E22-964D-CE0969424F75}&quot; zone-id=&quot;15&quot; zone-ids=[10]</toggle-action>
+            <button-visual-state />
+            <button-visual-state />
+          </button>
+        </zone>
+        <zone h='16600' id='16' name='Sheet 4' show-title='false' w='20086' x='61' y='1071'>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='0' />
+          </zone-style>
+        </zone>
+        <zone h='16600' id='17' name='Sheet 4 (2)' show-title='false' w='20209' x='61' y='18206' />
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='1800' minheight='1800' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='23' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='97858' id='22' param='vert' type-v2='layout-flow' w='99018' x='491' y='1071'>
+                <zone fixed-size='280' h='56627' id='5' is-fixed='true' name='Sheet 1' w='45639' x='53133' y='937'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='solid' />
+                    <format attr='border-width' value='1' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                    <format attr='background-color' value='#e6e6e6' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='143' h='16600' id='16' is-fixed='true' name='Sheet 4' show-title='false' w='20086' x='61' y='1071'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='27845' id='10' name='Sheet 5' param='[federated.0tchcic0vbq0km126799s13vbg1a].[none:Date:qk]' show-domain='false' show-null-ctrls='false' show-reldate-picker='false' type-v2='filter' w='20209' x='61' y='71754'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='solid' />
+                    <format attr='border-width' value='1' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                    <format attr='background-color' value='#e6e6e6' />
+                  </zone-style>
+                </zone>
+                <zone h='18206' id='11' mode='checkdropdown' name='Sheet 5' param='[federated.0tchcic0vbq0km126799s13vbg1a].[none:Time_of_Day:nk]' type-v2='filter' w='10135' x='10135' y='53146'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='solid' />
+                    <format attr='border-width' value='1' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                    <format attr='background-color' value='#e6e6e6' />
+                  </zone-style>
+                </zone>
+                <zone h='18206' id='12' mode='checkdropdown' name='Sheet 5' param='[federated.0tchcic0vbq0km126799s13vbg1a].[none:Weekday:nk]' type-v2='filter' w='10135' x='61' y='53146'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='solid' />
+                    <format attr='border-width' value='1' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                    <format attr='background-color' value='#e6e6e6' />
+                  </zone-style>
+                </zone>
+                <zone h='18206' id='13' mode='checkdropdown' name='Sheet 5' param='[federated.0tchcic0vbq0km126799s13vbg1a].[none:Month_name:nk]' type-v2='filter' w='10135' x='10135' y='34806'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='solid' />
+                    <format attr='border-width' value='1' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                    <format attr='background-color' value='#e6e6e6' />
+                  </zone-style>
+                </zone>
+                <zone h='18206' id='14' mode='checkdropdown' name='Sheet 5' param='[federated.0tchcic0vbq0km126799s13vbg1a].[none:coffee_name:nk]' type-v2='filter' w='10135' x='61' y='34806'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='solid' />
+                    <format attr='border-width' value='1' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                    <format attr='background-color' value='#e6e6e6' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='56091' id='9' is-fixed='true' name='Sheet 5' w='32494' x='20393' y='1205'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='solid' />
+                    <format attr='border-width' value='1' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                    <format attr='background-color' value='#e6e6e6' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='142' h='16600' id='17' is-fixed='true' name='Sheet 4 (2)' show-title='false' w='20209' x='61' y='18206'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='41823' id='3' is-fixed='true' name='Sheet 2' w='48280' x='50573' y='57678'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='solid' />
+                    <format attr='border-width' value='1' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                    <format attr='background-color' value='#e6e6e6' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='41901' id='4' is-fixed='true' name='Sheet 3' w='30037' x='20393' y='57697'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='solid' />
+                    <format attr='border-width' value='1' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                    <format attr='background-color' value='#e6e6e6' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{D0A9364F-19F0-47C7-A5E9-4A7F547770E8}' />
+    </dashboard>
+  </dashboards>
+  <windows saved-dpi-scale-factor='1.25' source-height='37'>
+    <window class='dashboard' maximized='true' name='Dashboard 1'>
+      <viewpoints>
+        <viewpoint name='Sheet 1'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Sheet 2'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Sheet 3'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Sheet 4' />
+        <viewpoint name='Sheet 4 (2)' />
+        <viewpoint name='Sheet 5'>
+          <zoom type='entire-view' />
+        </viewpoint>
+      </viewpoints>
+      <active id='4' />
+      <device-preview visible='true' />
+      <simple-id uuid='{91FA9834-5D4D-4E22-964D-CE0969424F75}' />
+    </window>
+    <window class='worksheet' hidden='true' name='Sheet 1'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+        <highlight>
+          <color-one-way>
+            <field>[federated.0tchcic0vbq0km126799s13vbg1a].[none:coffee_name:nk]</field>
+            <field>[federated.0tchcic0vbq0km126799s13vbg1a].[qr:Date:ok]</field>
+            <field>[federated.0tchcic0vbq0km126799s13vbg1a].[yr:Date:ok]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{18D15BE1-48A1-48F0-B7FA-D03E1EE9E522}' />
+    </window>
+    <window class='worksheet' hidden='true' name='Sheet 2'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+        <highlight>
+          <color-one-way>
+            <field>[federated.0tchcic0vbq0km126799s13vbg1a].[none:coffee_name:nk]</field>
+            <field>[federated.0tchcic0vbq0km126799s13vbg1a].[yr:Date:ok]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{1247C8CF-607E-4D89-87A0-13E5414B455D}' />
+    </window>
+    <window class='worksheet' hidden='true' name='Sheet 3'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+        <highlight>
+          <color-one-way>
+            <field>[federated.0tchcic0vbq0km126799s13vbg1a].[none:Month_name:nk]</field>
+            <field>[federated.0tchcic0vbq0km126799s13vbg1a].[none:Time_of_Day:nk]</field>
+            <field>[federated.0tchcic0vbq0km126799s13vbg1a].[none:Weekday:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{6A049F44-29C8-47FE-B5FA-A79B4AC50046}' />
+    </window>
+    <window class='worksheet' hidden='true' name='Sheet 4'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <selection-collection>
+          <tuple-selection>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields />
+                  <y-fields />
+                </pane-descriptor>
+                <columns>
+                  <field>[federated.0tchcic0vbq0km126799s13vbg1a].[sum:money:ok]</field>
+                  <field>[federated.0tchcic0vbq0km126799s13vbg1a].[sum:money:qk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>112245.57999999967</value>
+                <value>112245.57999999967</value>
+              </tuple>
+            </tuple-reference>
+          </tuple-selection>
+        </selection-collection>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0tchcic0vbq0km126799s13vbg1a].[:Measure Names]</field>
+            <field>[federated.0tchcic0vbq0km126799s13vbg1a].[none:coffee_name:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{10034234-F164-4019-927E-A874787BBA34}' />
+    </window>
+    <window class='worksheet' hidden='true' name='Sheet 4 (2)'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0tchcic0vbq0km126799s13vbg1a].[:Measure Names]</field>
+            <field>[federated.0tchcic0vbq0km126799s13vbg1a].[none:coffee_name:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{DB3C7DBB-0A93-4E8D-80B8-19D633EA4EEF}' />
+    </window>
+    <window class='worksheet' hidden='true' name='Sheet 5'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card param='[federated.0tchcic0vbq0km126799s13vbg1a].[none:Date:qk]' show-domain='false' show-null-ctrls='false' type='filter' />
+            <card param='[federated.0tchcic0vbq0km126799s13vbg1a].[none:Time_of_Day:nk]' type='filter' />
+            <card param='[federated.0tchcic0vbq0km126799s13vbg1a].[none:Weekday:nk]' type='filter' />
+            <card param='[federated.0tchcic0vbq0km126799s13vbg1a].[none:Month_name:nk]' type='filter' />
+            <card param='[federated.0tchcic0vbq0km126799s13vbg1a].[none:coffee_name:nk]' type='filter' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0tchcic0vbq0km126799s13vbg1a].[none:Date:qk]</field>
+            <field>[federated.0tchcic0vbq0km126799s13vbg1a].[none:Month_name:nk]</field>
+            <field>[federated.0tchcic0vbq0km126799s13vbg1a].[none:Time_of_Day:nk]</field>
+            <field>[federated.0tchcic0vbq0km126799s13vbg1a].[none:Weekday:nk]</field>
+            <field>[federated.0tchcic0vbq0km126799s13vbg1a].[none:coffee_name:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{6442F905-0BC7-4FCE-A275-1E8FDA022A43}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='192' name='Dashboard 1' width='192'>
+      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
+    </thumbnail>
+  </thumbnails>
+</workbook>
